@@ -1,0 +1,11 @@
+id,text,domain,n_chars
+it_01,Il consiglio comunale ha approvato ieri sera il nuovo piano per la mobilità ciclabile del centro.,news,97
+it_02,"Buongiorno, la chiamo dall'ufficio amministrativo: potrebbe confermarmi il codice della pratica?",customer_care,96
+it_03,Ma davvero pensavi che me ne sarei accorto così tardi? Non ci posso credere!,emotional,76
+it_04,Il fatturato del terzo trimestre è cresciuto del dodici virgola quattro per cento rispetto al 2024.,finance,99
+it_05,L'assemblea si terrà il ventisette novembre alle ore quindici e trenta presso la sede di via Roma.,formal,98
+it_06,"Aggiungi trecento grammi di farina, un pizzico di sale e mescola finché il composto non è liscio.",instructional,97
+it_07,"Va bene, ci vediamo domani verso le sei.",conversational,40
+it_08,"Girate a sinistra dopo il semaforo, poi proseguite dritto per circa quattrocento metri.",directions,87
+it_09,Questo modello utilizza una rete neurale profonda addestrata su oltre due milioni di campioni audio.,technical,100
+it_10,"Che bello rivederti! Sono passati almeno cinque anni, sbaglio?",emotional,62
